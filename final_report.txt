@@ -1,0 +1,15 @@
+FantasyID Final Demo Report
+========================================
+Date/time: 2026-05-07 21:13:20
+Model used: yolov8n
+Dataset: FantasyID-mini
+
+Results per attack type:
+- bonafide: correct=0/3, accuracy=0.00%, avg_conf=0.555
+- digital_3: correct=1/6, accuracy=16.67%, avg_conf=0.331
+- facedancer: correct=3/3, accuracy=100.00%, avg_conf=0.487
+
+Overall accuracy: 33.33%
+
+Conclusion:
+The YOLOv8n model can detect manipulations in ID cards, but performance varies by attack type. Face manipulation patterns are easier for this model than subtle text manipulations in this mini dataset. For stronger real-world reliability, increase training data diversity and tune confidence thresholds.

@@ -1,0 +1,3 @@
+Hardest attack type to detect: digital_3
+Detection rate: 0.6667
+Sample count: 21

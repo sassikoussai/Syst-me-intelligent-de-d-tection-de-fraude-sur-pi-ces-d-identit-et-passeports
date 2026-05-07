@@ -1,0 +1,11 @@
+torch
+torchvision
+ultralytics
+opencv-python
+pandas
+matplotlib
+Pillow
+tqdm
+pyyaml
+gradio
+rapidocr-onnxruntime

@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Weights & checkpoints (trop lourds pour GitHub — régénérer localement)
+*.pt
+*.pth
+*.onnx
+
+# Ultralytics runs (ré-entraînement local)
+runs/
+
+# Jeux de données et artefacts YOLO (télécharger / régénérer selon README)
+data/
+yolo_dataset/
+
+# Fichiers temporaires interface / sorties lourdes optionnelles
+notebooks/interface_outputs/
+
+# Cursor / local
+.cursor/
